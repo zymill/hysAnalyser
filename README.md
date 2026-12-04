@@ -194,7 +194,7 @@ flvAnalyser overview (Chinese): [https://cloud.tencent.com/developer/article/234
 
 ## Licensing Contact and Fees
 
-* Zhihu (Chinese): [https://www.zhihu.com/people/zymill]
+* Zhihu (Chinese): [https://blog.csdn.net/zymill]
 
 * WeChat: wybase
 
