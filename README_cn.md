@@ -55,6 +55,12 @@
     <img src="image/result_main.png" width="1280"/>
 </center>
 
+### 码率分布
+
+<center class="half">
+    <img src="image/bitrate_pids.png" width="1280"/>
+</center>
+
 ### 逐包分析
 
 * 全量包
@@ -200,9 +206,9 @@
 
 ## 授权联系和费用介绍
 
-  * 知乎 (Chinese)：[https://www.zhihu.com/people/zymill]
+  * CSDN (Chinese)：[https://blog.csdn.net/zymill]
 
-  * 微信： wybase
+  * 微信： wybase  (公众号：hysAnalyser)
 
   * Email: hybase@qq.com
   

@@ -53,6 +53,12 @@ hysAnalyser is a professional MPEG-TS data analysis and conversion tool (GitHub:
     <img src="image/result_main.png" width="1280"/>
 </center>
 
+### Bitrate of Pids
+
+<center class="half">
+    <img src="image/bitrate_pids.png" width="1280"/>
+</center>
+
 ### Packet-by-Packet Analysis
 
 * All packets
@@ -194,9 +200,9 @@ flvAnalyser overview (Chinese): [https://cloud.tencent.com/developer/article/234
 
 ## Licensing Contact and Fees
 
-* Zhihu (Chinese): [https://www.zhihu.com/people/zymill]
+* CSDN (Chinese): [https://blog.csdn.net/zymill]
 
-* WeChat: wybase
+* WeChat: wybase (公众号：hysAnalyser)
 
 * Email: hybase@qq.com
 
