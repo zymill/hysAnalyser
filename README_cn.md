@@ -16,7 +16,7 @@
 
   * 3）UDP/SRT实时流监测（实时码率曲线，PCR曲线，TR 101290统计, PSI/SI, 音视频详情）
 
-  * 4）Video Play Support: Audio/Video Codec List
+  * 4）视频播放能力: Audio/Video Codec List
     - Audio Codec：MP1/MP2/MP3/AAC/AC3/EAC3/**Audio Vivid(AV3A)**/**DRA**
 	- Video Codec：**AVS1/AVS+/AVS2/AVS3**, MPEG-1/2/4，H.264/AVC、H.265/HEVC、**H.266/VVC**
 
@@ -178,9 +178,6 @@
   flvAnalyser综述 (Chinese): [https://cloud.tencent.com/developer/article/2344723]
 
 
-  (知乎发布地址)[https://zhuanlan.zhihu.com/p/1902174484636631934]
-
-
 ## 功能详细说明 
 
   * TS流分析专栏 (腾讯云): [https://cloud.tencent.com/developer/column/105278]
@@ -193,11 +190,11 @@
 
   * hysAnalyser 从MPEG-TS导出ES功能指南: [https://cloud.tencent.com/developer/article/2521046]
   
-  * hysAnalyser 特色的TS流编辑、剪辑和转存MP4功能指南: [https://zhuanlan.zhihu.com/p/1909374534462706463]
+  * hysAnalyser 特色的TS流编辑、剪辑和转存MP4功能指南: [https://cloud.tencent.com/developer/article/2524194]
   
-  * hysAnalyser 逐包分析MPEG-TS的功能指南: [https://zhuanlan.zhihu.com/p/1912444921148839675]
+  * hysAnalyser 逐包分析MPEG-TS的功能指南: [https://cloud.tencent.com/developer/article/2527384]
 
-  * hysAnalyser 分析非标准数据的功能指南: [https://zhuanlan.zhihu.com/p/1919683425092233142]
+  * hysAnalyser 分析非标准数据的功能指南: [https://cloud.tencent.com/developer/article/2533184]
   
   * hysAnalyser 支持菁彩视听双Vivid媒体信息解析: [https://cloud.tencent.com/developer/article/2537509]
   

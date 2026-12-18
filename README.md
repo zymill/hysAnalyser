@@ -188,11 +188,11 @@ flvAnalyser overview (Chinese): [https://cloud.tencent.com/developer/article/234
 
 * hysAnalyser guide to exporting ES from MPEG-TS: [https://cloud.tencent.com/developer/article/2521046]
 
-* hysAnalyser's distinctive TS stream editing, trimming and MP4 remuxing guide: [https://zhuanlan.zhihu.com/p/1909374534462706463]
+* hysAnalyser's distinctive TS stream editing, trimming and MP4 remuxing guide: [https://cloud.tencent.com/developer/article/2524194]
 
-* hysAnalyser packet-by-packet MPEG-TS analysis guide: [https://zhuanlan.zhihu.com/p/1912444921148839675]
+* hysAnalyser packet-by-packet MPEG-TS analysis guide: [https://cloud.tencent.com/developer/article/2527384]
 
-* hysAnalyser guide to analyzing non-standard data: [https://zhuanlan.zhihu.com/p/1919683425092233142]
+* hysAnalyser guide to analyzing non-standard data: [https://cloud.tencent.com/developer/article/2533184]
 
 * hysAnalyser support for parsing dual-Vivid (Audio Vivid) media information: [https://cloud.tencent.com/developer/article/2537509]
 
